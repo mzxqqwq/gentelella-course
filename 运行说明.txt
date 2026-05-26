@@ -1,0 +1,23 @@
+校园课程管理系统运行说明
+
+方式一：直接查看打包页面
+1. 打开 dist 文件夹
+2. 进入 production 文件夹
+3. 双击 login.html
+4. 账号：admin，密码：123456
+
+方式二：使用开发服务器运行
+1. 在项目根目录打开终端
+2. 执行 npm install
+3. 执行 npm run dev
+4. 浏览器访问 http://localhost:9173/production/login.html
+5. 账号：admin，密码：123456
+
+主要页面：
+- production/login.html：登录页
+- production/index.html：数据看板
+- production/courses.html：课程管理
+- production/students.html：学生管理
+- production/homework.html：作业统计
+- production/notices.html：通知公告
+- production/profile.html：个人中心

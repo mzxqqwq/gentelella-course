@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数据看板 | 校园课程管理系统</title>
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="module" src="/src/main-v4.js"></script>
+</head>
+<body data-shell="admin" data-page="dashboard" data-breadcrumb="首页 | 数据看板">
+
+<main class="main">
+<div class="page-wrapper">
+
+  <div class="page-header">
+    <div class="page-header-row">
+      <div><div class="page-pretitle">Overview</div><h1 class="page-title">校园课程数据看板</h1></div>
+      <div class="page-actions"><a class="btn btn-outline" href="courses.html">查看课程</a><a class="btn btn-primary" href="homework.html">作业统计</a></div>
+    </div>
+  </div>
+
+  <div class="row col-4">
+    <div class="card"><div class="stat"><div class="stat-icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M4 4.5A2.5 2.5 0 016.5 2H20v20H6.5A2.5 2.5 0 014 19.5z"/></svg></div><div class="stat-content"><div class="stat-label">课程总数</div><div class="stat-value-row"><span class="stat-value">36</span><span class="stat-change up">+4</span></div><div class="stat-subtext">本学期新增 4 门课程</div></div></div></div>
+    <div class="card"><div class="stat"><div class="stat-icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0114 0"/></svg></div><div class="stat-content"><div class="stat-label">学生人数</div><div class="stat-value-row"><span class="stat-value">1,248</span><span class="stat-change up">8%</span></div><div class="stat-subtext">覆盖 18 个教学班</div></div></div></div>
+    <div class="card"><div class="stat"><div class="stat-icon yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.42A12 12 0 0119 15c0 3-3 5-7 5s-7-2-7-5a12 12 0 01.84-4.42L12 14z"/></svg></div><div class="stat-content"><div class="stat-label">任课教师</div><div class="stat-value-row"><span class="stat-value">64</span><span class="stat-change up">+6</span></div><div class="stat-subtext">含公共课与专业课教师</div></div></div></div>
+    <div class="card"><div class="stat"><div class="stat-icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12l6 6L21 6"/></svg></div><div class="stat-content"><div class="stat-label">作业提交率</div><div class="stat-value-row"><span class="stat-value">92%</span><span class="stat-change up">5%</span></div><div class="stat-subtext">较上周提升 5%</div></div></div></div>
+  </div>
+
+  <div class="row col-8-4">
+    <div class="card">
+      <div class="chart-header"><div class="chart-header-left"><div class="card-title">课程访问趋势</div><div class="chart-stat" style="margin-top:8px">6,782 <span style="font-size:13px;font-weight:500;color:var(--green)">↑ 7%</span></div><div style="font-size:11.5px;color:var(--text-muted)">最近 7 天课程平台访问情况</div></div><div class="chart-tabs"><button class="chart-tab active">7 天</button><button class="chart-tab">30 天</button><button class="chart-tab">90 天</button></div></div>
+      <div class="chart-area"><div data-chart="dashboard-network" style="width:100%;height:100%"></div></div>
+      <div class="card-footer" style="display:flex;gap:20px;font-size:11.5px;color:var(--text-muted)"><span style="display:flex;align-items:center;gap:5px"><span style="width:10px;height:3px;background:var(--primary);border-radius:2px;display:inline-block"></span> 课程访问</span><span style="display:flex;align-items:center;gap:5px"><span style="width:10px;height:3px;background:var(--azure);border-radius:2px;display:inline-block;opacity:.6"></span> 学习记录</span></div>
+    </div>
+    <div class="card">
+      <div class="card-header"><div><div class="card-title">近期动态</div><div class="card-subtitle">教务系统模拟消息</div></div></div>
+      <div class="card-body" style="padding:8px 16px"><ul class="activity-list">
+        <li class="activity-item"><div class="activity-avatar" style="background:linear-gradient(135deg,var(--primary),var(--primary-dk))">高</div><div><div class="activity-body"><strong>高等数学</strong> 发布第 8 次课后作业</div><div class="activity-time">2 分钟前</div></div></li>
+        <li class="activity-item"><div class="activity-avatar" style="background:linear-gradient(135deg,var(--blue),#0550a0)">软</div><div><div class="activity-body"><strong>软件工程</strong> 完成期末项目分组</div><div class="activity-time">18 分钟前</div></div></li>
+        <li class="activity-item"><div class="activity-avatar" style="background:linear-gradient(135deg,var(--green),#1a8a32)">数</div><div><div class="activity-body"><strong>数据库原理</strong> 作业提交率达到 95%</div><div class="activity-time">45 分钟前</div></div></li>
+        <li class="activity-item"><div class="activity-avatar" style="background:linear-gradient(135deg,var(--yellow),#c97f00)">通</div><div><div class="activity-body"><strong>教务处</strong> 发布期末考试安排</div><div class="activity-time">1 小时前</div></div></li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="row col-8-4">
+    <div class="card"><div class="card-header"><div><div class="card-title">重点课程进度</div><div class="card-subtitle">本学期课程进度概览</div></div><a class="btn btn-outline btn-sm" href="courses.html">全部课程 →</a></div><div class="card-body p-0"><div class="table-responsive"><table class="table"><thead><tr><th>课程</th><th>教师</th><th>进度</th><th>作业提交率</th><th>状态</th></tr></thead><tbody>
+      <tr><td class="cell-strong">Web 前端开发</td><td>陈老师</td><td>第 14 周</td><td><div class="progress-thin"><div class="bar" style="width:94%;background:var(--green)"></div></div></td><td><span class="status status-green">正常</span></td></tr>
+      <tr><td class="cell-strong">数据库原理</td><td>王老师</td><td>第 13 周</td><td><div class="progress-thin"><div class="bar" style="width:88%;background:var(--primary)"></div></div></td><td><span class="status status-green">正常</span></td></tr>
+      <tr><td class="cell-strong">软件工程</td><td>刘老师</td><td>第 15 周</td><td><div class="progress-thin"><div class="bar" style="width:76%;background:var(--yellow)"></div></div></td><td><span class="status status-yellow">待跟进</span></td></tr>
+      <tr><td class="cell-strong">计算机网络</td><td>赵老师</td><td>第 12 周</td><td><div class="progress-thin"><div class="bar" style="width:91%;background:var(--blue)"></div></div></td><td><span class="status status-blue">复习中</span></td></tr>
+    </tbody></table></div></div></div>
+    <div class="card"><div class="card-header"><div><div class="card-title">作业完成占比</div><div class="card-subtitle">已交 / 未交 / 延期</div></div></div><div class="card-body"><div class="donut-block"><div class="donut-svg"><div data-chart="device-usage" style="width:100%;height:100%"></div><div class="donut-center-label"><div class="num">92%</div><div class="sub">提交率</div></div></div><div class="donut-legend"><div><span style="background:var(--primary)"></span> 已提交</div><div><span style="background:var(--azure)"></span> 已批改</div><div><span style="background:var(--yellow)"></span> 待提交</div><div><span style="background:var(--purple)"></span> 延期</div></div></div></div></div>
+  </div>
+
+</div>
+</main>
+
+</body>
+</html>

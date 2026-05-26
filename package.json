@@ -1,0 +1,36 @@
+{
+  "name": "course-admin-frontend",
+  "version": "4.0.0",
+  "type": "module",
+  "description": "校园课程管理系统，包含登录、数据看板、课程管理、学生管理、作业统计、通知公告和个人中心。",
+  "scripts": {
+    "dev": "vite --clearScreen false",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "course",
+    "campus",
+    "dashboard",
+    "html",
+    "scss",
+    "javascript",
+    "vite",
+    "echarts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "src",
+    "production",
+    "vite.config.js"
+  ],
+  "devDependencies": {
+    "sass": "^1.99.0",
+    "terser": "^5.47.1",
+    "vite": "^8.0.13"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0"
+  }
+}

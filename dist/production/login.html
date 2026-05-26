@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登录 | 校园课程管理系统</title>
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="./site.webmanifest">
+<meta name="theme-color" content="#1ABB9C" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a2332" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="./images/apple-touch-icon.svg">
+<meta name="description" content="校园课程管理系统包含登录、数据看板、课程管理、学生管理、作业统计、通知公告和个人中心。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="登录">
+<meta property="og:description" content="校园课程管理系统包含登录、数据看板、课程管理、学生管理、作业统计、通知公告和个人中心。">
+<meta property="og:image" content="./images/android-chrome-512x512.svg">
+<meta property="og:site_name" content="校园课程管理系统">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;var theme=t||(d?'dark':'light');document.documentElement.setAttribute('data-theme',theme);}catch(e){}})();</script>
+  <script type="module" crossorigin src="../js/rolldown-runtime-BNzIylc-.js"></script>
+  <script type="module" crossorigin src="../js/main-v4-D6bHXHio.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-v4-C89OOrcz.css">
+</head>
+<body>
+
+<div class="auth-page">
+  <div class="auth-card">
+    <div class="auth-brand">
+      <div class="brand-icon">课</div>
+      <div class="brand-name">校园课程 <small style="font-weight:400;color:var(--text-muted);font-size:13px;margin-left:2px">管理系统</small></div>
+    </div>
+
+    <div class="auth-title">欢迎登录</div>
+    <div class="auth-subtitle">欢迎使用校园课程管理系统，输入账号密码即可进入。</div>
+
+    <form id="loginForm">
+      <div class="form-group">
+        <label class="form-label" for="username">账号</label>
+        <div class="input-group">
+          <svg class="input-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="5" r="3"/><path d="M2.5 14c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5"/></svg>
+          <input type="text" id="username" class="form-control" placeholder="请输入账号" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="password">密码</label>
+        <div class="input-group">
+          <svg class="input-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 016 0v2"/></svg>
+          <input type="password" id="password" class="form-control" placeholder="请输入密码" required>
+        </div>
+      </div>
+
+      <div class="auth-actions">
+        <label class="form-check">
+          <input type="checkbox" checked> 记住登录状态
+        </label>
+        <span style="color:var(--text-muted)">校园教务平台</span>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;height:38px">
+        登录系统
+      </button>
+    </form>
+
+    <div class="auth-divider">系统功能</div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div class="btn btn-outline" style="justify-content:center;cursor:default">课程管理</div>
+      <div class="btn btn-outline" style="justify-content:center;cursor:default">作业统计</div>
+    </div>
+
+    <div class="auth-footer">
+      默认账号：admin，默认密码：123456。
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('loginForm').addEventListener('submit', function (event) {
+  event.preventDefault();
+  localStorage.setItem('courseAdminLoggedIn', '1');
+  window.location.href = 'index.html';
+});
+</script>
+
+</body>
+</html>

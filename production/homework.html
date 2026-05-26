@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作业统计 | 校园课程管理系统</title>
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="module" src="/src/main-v4.js"></script>
+</head>
+<body data-shell="admin" data-page="homework" data-breadcrumb="首页 | 作业统计">
+
+<main class="main">
+<div class="page-wrapper">
+
+  <div class="page-header"><div class="page-header-row"><div><div class="page-pretitle">Homework</div><h1 class="page-title">作业统计</h1></div><div class="page-actions"><button class="btn btn-outline">下载报表</button><button class="btn btn-primary">发布作业</button></div></div></div>
+  <div class="row col-8-4"><div class="card"><div class="card-header"><div><div class="card-title">各课程作业提交情况</div><div class="card-subtitle">柱状图为模板演示图表</div></div></div><div class="chart-area" style="height:300px"><div data-chart="sales-bar" style="width:100%;height:100%"></div></div></div><div class="card"><div class="card-header"><div><div class="card-title">总体完成率</div><div class="card-subtitle">静态统计</div></div></div><div class="card-body"><div class="donut-block"><div class="donut-svg"><div data-chart="traffic-donut" style="width:100%;height:100%"></div><div class="donut-center-label"><div class="num">92%</div><div class="sub">已提交</div></div></div><div class="donut-legend"><div><span style="background:var(--primary)"></span> 已提交</div><div><span style="background:var(--azure)"></span> 已批改</div><div><span style="background:var(--yellow)"></span> 待提交</div><div><span style="background:var(--purple)"></span> 延期</div></div></div></div></div></div>
+  <div class="card"><div class="card-header"><div><div class="card-title">作业明细</div><div class="card-subtitle">各课程最近一次作业提交情况</div></div></div><div class="card-body p-0"><div class="table-responsive"><table class="table"><thead><tr><th>作业名称</th><th>所属课程</th><th>截止时间</th><th>已提交</th><th>未提交</th><th>提交率</th><th>状态</th></tr></thead><tbody>
+    <tr><td class="cell-strong">HTML/CSS 页面设计</td><td>Web 前端开发</td><td>2026-06-02</td><td>116</td><td>4</td><td><div class="progress-thin"><div class="bar" style="width:97%;background:var(--green)"></div></div></td><td><span class="status status-green">良好</span></td></tr>
+    <tr><td class="cell-strong">SQL 查询练习</td><td>数据库原理</td><td>2026-06-04</td><td>108</td><td>12</td><td><div class="progress-thin"><div class="bar" style="width:90%;background:var(--primary)"></div></div></td><td><span class="status status-green">正常</span></td></tr>
+    <tr><td class="cell-strong">需求分析文档</td><td>软件工程</td><td>2026-06-06</td><td>91</td><td>29</td><td><div class="progress-thin"><div class="bar" style="width:76%;background:var(--yellow)"></div></div></td><td><span class="status status-yellow">需提醒</span></td></tr>
+    <tr><td class="cell-strong">网络拓扑实验</td><td>计算机网络</td><td>2026-06-08</td><td>112</td><td>8</td><td><div class="progress-thin"><div class="bar" style="width:93%;background:var(--blue)"></div></div></td><td><span class="status status-blue">批改中</span></td></tr>
+  </tbody></table></div></div></div>
+
+</div>
+</main>
+
+</body>
+</html>
